@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d3e192f] - 2026-12-26 02:46:35 IST
+
+- **Progression**: `0bc95d4` --> `d3e192f`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `d3e192f`
+- **Timestamp (IST)**: `2026-12-26 02:46:35 IST`
+- **Commit Message**: `docs:customize prompt for safety`
+
+### Progression Summary
+Added a dedicated commit skill and changelog helper for safe repository progression.
+Updated prompt guidance and the setup copy of the commit skill.
+The staged scope was limited to four workflow and prompt files.
+
+### Keylogger Report
+Newest keylogger log is non-empty.
+The primary commit changed no keylogger log or executable files.
+The log is not reproduced or included in the commit.
+No captured text is reported.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
