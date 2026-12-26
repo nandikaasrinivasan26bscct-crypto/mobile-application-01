@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "quizzes": [
+  {
+    "id": "boundaries-quiz",
+    "title": "My Body Quiz",
+    "description": "Practice simple boundary choices.",
+    "topicIds": ["body-boundaries", "safe-and-unsafe-touch", "trusted-adults"],
+    "questions": [
+      {"prompt": "If a touch feels unsafe or confusing, what can you do?", "choices": ["Keep it secret", "Say no and tell a trusted adult", "Give the person a secret task"], "answer": 1, "explanation": "You can say no, move away and tell a trusted adult."},
+      {"prompt": "Who is responsible if someone crosses a boundary?", "choices": ["The child", "Both people", "The person who crossed the boundary"], "answer": 2, "explanation": "The child is never to blame."},
+      {"prompt": "If one trusted adult cannot help, what is a good next step?", "choices": ["Tell nobody else", "Tell another trusted adult", "Keep it a secret"], "answer": 1, "explanation": "Keep telling safe adults until someone listens and helps."}
+      ]
+  },
+  {
+    "id": "secrets-quiz",
+    "title": "Secret Safety Quiz",
+    "description": "Learn about surprises and unsafe secrets.",
+    "topicIds": ["secrets", "trusted-adults", "speaking-up"],
+    "questions": [
+      {"prompt": "Which secret should always be told?", "choices": ["A surprise gift", "An unsafe touch secret", "A quiet surprise for later"], "answer": 1, "explanation": "Unsafe secrets should be told to a trusted adult."},
+      {"prompt": "What makes a trusted adult safe?", "choices": ["They listen and help", "They ask you to keep all secrets", "They make you scared"], "answer": 0, "explanation": "A trusted adult listens, believes you and helps."},
+      {"prompt": "You can tell a trusted adult if...", "choices": ["You feel completely sure of every detail", "You only remember a little", "You feel worried or unsafe"], "answer": 2, "explanation": "You do not need perfect details to ask for help."}
+      ]
+  }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "stories": [
+  {
+    "id": "body-boundaries",
+    "title": "My Body Belongs to Me",
+    "description": "Learn about private spaces and saying no.",
+    "topic": "Body boundaries",
+    "topicId": "body-boundaries",
+    "icon": "favorite",
+    "pages": [
+      {"text": "My body belongs to me. I can make choices that help me feel safe.", "guidance": "A caring adult listens and respects a child's boundary."},
+      {"text": "Some touches are caring, some feel awkward or uncomfortable, and a trusted adult can help me talk about the difference.", "guidance": "Use simple, real examples without asking the child to share personal experiences."},
+      {"text": "If a touch feels unsafe or confusing, I can say no, move away, and tell a trusted adult.", "guidance": "A child's first job is not to protect the other person."},
+      {"text": "You are never to blame if someone crosses your boundary.", "guidance": "Reassure the child with clear, direct language."}
+    ],
+    "takeaway": "My body belongs to me."
+  },
+  {
+    "id": "safe-and-unsafe",
+    "title": "Safe, Unsafe and Confusing",
+    "description": "Notice feelings and ask for help.",
+    "topic": "Safe touch",
+    "topicId": "safe-and-unsafe-touch",
+    "icon": "shield",
+    "pages": [
+      {"text": "A safe touch helps me feel cared for and respected.", "guidance": "Explain that context matters and caregivers should not shame or blame."},
+      {"text": "An unsafe or confusing touch may make my tummy feel worried, scared or mixed up.", "guidance": "Feelings are helpful signals, even when a situation is hard to name."},
+      {"text": "I do not keep an unsafe touch secret. I tell a trusted adult.", "guidance": "Teach that any promise to keep unsafe secrets should be broken."},
+      {"text": "It is okay to tell more than one adult until someone listens and helps.", "guidance": "Normalize persistence and reinforce the child is not responsible."}
+    ],
+    "takeaway": "Uncomfortable feelings are signs to seek help."
+  },
+  {
+    "id": "say-no",
+    "title": "The Brave Word: No",
+    "description": "Practice a strong voice and moving away.",
+    "topic": "Saying no",
+    "topicId": "saying-no",
+    "icon": "pan_tool",
+    "pages": [
+      {"text": "My voice is my own. I can say no in a clear voice.", "guidance": "Practise words, but do not require a child to be confrontational."},
+      {"text": "If I feel unsafe, I can step back and move to a safer place.", "guidance": "Moving away is a helpful option."},
+      {"text": "I can choose words or actions that help me get away.", "guidance": "Offer choices while keeping any response blame-free."},
+      {"text": "When I tell, I am doing the right thing.", "guidance": "Praise speaking up, not the child's bravery."}
+    ],
+    "takeaway": "I can say no and move away."
+  },
+  {
+    "id": "secrets",
+    "title": "Secrets, Surprises and Safety",
+    "description": "Know the difference and tell about unsafe secrets.",
+    "topic": "Secrets",
+    "topicId": "secrets",
+    "icon": "lock",
+    "pages": [
+      {"text": "Some surprises are happy and end soon. A secret that makes me worried can still be told.", "guidance": "Distinguish harmless surprises from safety concerns."},
+      {"text": "No one should ask me to keep a secret about unsafe touch or harm.", "guidance": "Children do not owe secrecy to keep someone safe."},
+      {"text": "I can tell a trusted adult even if someone said not to.", "guidance": "Use calm, concrete language."},
+      {"text": "If the first adult cannot help, I can tell another safe adult.", "guidance": "Help-seeking should continue until support is received."}
+    ],
+    "takeaway": "Unsafe secrets should always be told."
+  },
+  {
+    "id": "trusted-adults",
+    "title": "Finding a Trusted Adult",
+    "description": "Choose safe people who listen and help.",
+    "topic": "Trusted adults",
+    "topicId": "trusted-adults",
+    "icon": "people",
+    "pages": [
+      {"text": "A trusted adult listens, believes me, and helps keep me safe.", "guidance": "Trusted adults can be family members or caregivers, but roles vary."},
+      {"text": "I can name several trusted adults in case one is not available.", "guidance": "A list can include safer roles without collecting sensitive personal details."},
+      {"text": "I use my voice or go to a safe place and tell them what happened.", "guidance": "Avoid asking the child to recreate events."},
+      {"text": "If I am not heard, I can tell another trusted adult.", "guidance": "Persistence is a safety strategy."}
+    ],
+    "takeaway": "I can tell more than one trusted adult."
+  },
+  {
+    "id": "speaking-up",
+    "title": "Speaking Up Is Strong",
+    "description": "Tell until someone helps.",
+    "topic": "Speaking up",
+    "topicId": "speaking-up",
+    "icon": "campaign",
+    "pages": [
+      {"text": "Speaking up may feel hard. I can use one clear sentence.", "guidance": "Simple scripts can reduce pressure."},
+      {"text": "I can say, 'I feel unsafe' or 'Someone crossed my boundary.'", "guidance": "Offer phrases that fit local language and culture."},
+      {"text": "I do not need proof before asking for help.", "guidance": "Children should not investigate or confront."},
+      {"text": "The adult's job is to listen, act, and help me find safety.", "guidance": "Reassure children that help-seeking is not their fault."}
+    ],
+    "takeaway": "Telling is strong, and help matters."
+  }
+  ]
+}
